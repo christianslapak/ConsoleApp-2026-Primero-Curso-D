@@ -1,6 +1,9 @@
-﻿using System;
+﻿using ConsoleApp_2026_Primero_Curso_D;
+using System;
 
 Console.WriteLine("Hola curso");
+
+Persona p = new Persona();
 
 int numero = 30;
 EvaluarMayorQueDiez(numero);
